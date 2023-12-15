@@ -65,7 +65,7 @@ Height: 2′ 0″
 
 ## Ivysour
 
-![image](https://github.com/Gaming-with-dj-Pumpkin/Pok-dex/assets/150399374/caa721b7-b9eb-4e1f-a965-46f617bd113d)
+
 
 
 Ivysaur is a Grass/Poison Pokémon introduced in Generation I. It evolves from Bulbasaur starting at level 16, and evolves into Venusaur starting at level 32.
